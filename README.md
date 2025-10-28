@@ -1,2 +1,4 @@
 # App-dev
 My first repository
+**MY FAVORITE SERIES IS SLAMDUNK**
+*SLAMDUNK IS JAPANESE MOVIE*
